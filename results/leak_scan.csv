@@ -1,0 +1,73 @@
+term,n_reports,decision,reason
+HOSPITALISATION,270,REMOVED,is the HOSPITALIZATION outcome itself
+DEATH,207,REMOVED,is the DEATH outcome itself
+EMERGENCY CARE EXAMINATION,137,REMOVED,restates an ER visit
+RESPIRATORY ARREST,74,kept,genuine clinical condition / word match only
+CARDIAC ARREST,72,kept,genuine clinical condition / word match only
+SUICIDAL IDEATION,56,kept,genuine clinical condition / word match only
+SURGERY,32,REMOVED,"an intervention, implies hospital care"
+COMA,25,kept,genuine clinical condition / word match only
+HYPERVENTILATION,24,kept,genuine clinical condition / word match only
+APPARENT DEATH,23,REMOVED,restates death
+DISABILITY,21,REMOVED,is the DISABILITY outcome itself
+GLAUCOMA,21,kept,genuine clinical condition / word match only
+GYNAECOMASTIA,18,kept,genuine clinical condition / word match only
+COMPLETED SUICIDE,16,REMOVED,a suicide that was completed is a death
+SUICIDE ATTEMPT,12,kept,genuine clinical condition / word match only
+LIVER TRANSPLANT,11,REMOVED,"an intervention, implies hospitalisation"
+INTENSIVE CARE,8,REMOVED,an ICU stay implies hospitalisation
+HYPOVENTILATION,8,kept,genuine clinical condition / word match only
+RENAL TRANSPLANT,7,REMOVED,"an intervention, implies hospitalisation"
+CONGENITAL ANOMALY,7,REMOVED,is the CONGENITAL ANOMALY outcome itself
+CARDIO-RESPIRATORY ARREST,7,kept,genuine clinical condition / word match only
+INTRA-UTERINE DEATH,6,REMOVED,restates death
+FEAR OF DEATH,6,kept,genuine clinical condition / word match only
+DIALYSIS,6,REMOVED,"an intervention, implies hospital care"
+INTUBATION,5,REMOVED,"an intervention, implies hospital care"
+CONGENITAL CYSTIC KIDNEY DISEASE,5,kept,genuine clinical condition / word match only
+RESUSCITATION,4,REMOVED,"an intervention, implies hospital care"
+GLASGOW COMA SCALE ABNORMAL,4,kept,genuine clinical condition / word match only
+SUDDEN DEATH,3,REMOVED,restates death
+PHYSICAL DISABILITY,3,REMOVED,restates disability
+DEPRESSION SUICIDAL,3,kept,genuine clinical condition / word match only
+BRAIN DEATH,3,REMOVED,restates death
+CONGENITAL CENTRAL NERVOUS SYSTEM ANOMALY,2,kept,genuine clinical condition / word match only
+CORONARY ARTERY SURGERY,2,REMOVED,"an intervention, implies hospital care"
+CARDIAC DEATH,2,REMOVED,restates death
+SUDDEN INFANT DEATH SYNDROME,2,REMOVED,restates death
+SARCOMA,2,kept,genuine clinical condition / word match only
+SUICIDAL BEHAVIOUR,2,kept,genuine clinical condition / word match only
+ENDOTRACHEAL INTUBATION,2,REMOVED,"an intervention, implies hospital care"
+SINUS ARREST,2,kept,genuine clinical condition / word match only
+MECHANICAL VENTILATION,2,REMOVED,"an intervention, implies hospital care"
+EMERGENCY CARE,2,REMOVED,restates an ER visit
+AUTOPSY,1,REMOVED,only performed after death
+LAPAROSCOPIC SURGERY,1,REMOVED,"an intervention, implies hospital care"
+NEUROSURGERY,1,REMOVED,"an intervention, implies hospital care"
+IMMUNE RECONSTITUTION INFLAMMATORY SYNDROME ASSOCIATED KAPOSI'S SARCOMA,1,kept,genuine clinical condition / word match only
+ORAL SURGERY,1,kept,genuine clinical condition / word match only
+ORAL CAVITY NEOPLASM SURGERY,1,kept,genuine clinical condition / word match only
+RENAL SURGERY,1,REMOVED,"an intervention, implies hospital care"
+COMA ACIDOTIC,1,kept,genuine clinical condition / word match only
+EWING'S SARCOMA,1,kept,genuine clinical condition / word match only
+HEART DISEASE CONGENITAL,1,kept,genuine clinical condition / word match only
+WALKING DISABILITY,1,REMOVED,restates disability
+LIVER TRANSPLANT REJECTION,1,kept,genuine clinical condition / word match only
+CARDIO-RESPIRATORY ARREST NEONATAL,1,kept,genuine clinical condition / word match only
+MICROGRAPHIC SKIN SURGERY,1,kept,genuine clinical condition / word match only
+APPARENT LIFE THREATENING EVENT,1,REMOVED,restates LIFE THREATENING
+SUDDEN CARDIAC DEATH,1,REMOVED,restates death
+LEIOMYOSARCOMA,1,kept,genuine clinical condition / word match only
+BONE MARROW TRANSPLANT,1,REMOVED,"an intervention, implies hospitalisation"
+EYE LASER SURGERY,1,kept,genuine clinical condition / word match only
+ENDOTRACHEAL INTUBATION COMPLICATION,1,kept,genuine clinical condition / word match only
+CORNEAL TRANSPLANT,1,REMOVED,an intervention
+DIABETIC COMA,1,kept,genuine clinical condition / word match only
+MEDICAL INDUCTION OF COMA,1,REMOVED,"an intervention, implies ICU"
+TRANSPLANT REJECTION,1,kept,genuine clinical condition / word match only
+CONGENITAL INFECTION,1,kept,genuine clinical condition / word match only
+OPEN ANGLE GLAUCOMA,1,kept,genuine clinical condition / word match only
+VENTILATION/PERFUSION SCAN ABNORMAL,1,kept,genuine clinical condition / word match only
+CONGENITAL HYPOTHYROIDISM,1,kept,genuine clinical condition / word match only
+CHONDROSARCOMA,1,kept,genuine clinical condition / word match only
+PANCREAS TRANSPLANT REJECTION,1,kept,genuine clinical condition / word match only

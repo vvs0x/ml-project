@@ -1,0 +1,190 @@
+{
+  "n_reports": 38987,
+  "n_train": 25876,
+  "n_val": 4662,
+  "n_test": 8449,
+  "labels_kept": [
+    "HEALTH_CARE_VISIT",
+    "ER_VISIT",
+    "HOSPITALIZATION",
+    "LIFE_THREATENING",
+    "DEATH",
+    "DISABILITY",
+    "REQ_INTERVENTION",
+    "ANY_SERIOUS"
+  ],
+  "labels_dropped": [],
+  "n_leak_terms_removed": 34,
+  "symptom_model": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext",
+  "pooling": "mean",
+  "best_nn_params": {
+    "hidden": [
+      512,
+      128
+    ],
+    "dropout": 0.3,
+    "lr": 0.0003
+  },
+  "vocab_size": 419,
+  "test_macro_auc": {
+    "Prior": 0.5,
+    "LogReg": 0.7365,
+    "NN": 0.7638
+  },
+  "test_macro_pr_auc": {
+    "Prior": 0.1184,
+    "LogReg": 0.2625,
+    "NN": 0.2892
+  },
+  "test_any_serious_auc": {
+    "LogReg": 0.7195,
+    "NN": 0.7277
+  },
+  "rare_share_test": 0.461,
+  "groups_macro_auc": {
+    "rare/unseen symptom": {
+      "LogReg": 0.7123,
+      "NN": 0.7497,
+      "NN (d) no product": 0.7344
+    },
+    "common symptoms only": {
+      "LogReg": 0.7625,
+      "NN": 0.7639,
+      "NN (d) no product": 0.7681
+    },
+    "rare, excl. ovarian cancer": {
+      "LogReg": 0.6875,
+      "NN": 0.7425,
+      "NN (d) no product": 0.7341
+    }
+  },
+  "bootstrap_macro": {
+    "all test reports": {
+      "diff": 0.0272,
+      "ci95": [
+        0.0181,
+        0.0367
+      ]
+    },
+    "rare/unseen symptom": {
+      "diff": 0.0375,
+      "ci95": [
+        0.022,
+        0.0542
+      ]
+    },
+    "common symptoms only": {
+      "diff": 0.0014,
+      "ci95": [
+        -0.011,
+        0.0155
+      ]
+    },
+    "rare, excl. ovarian cancer": {
+      "diff": 0.0551,
+      "ci95": [
+        0.0359,
+        0.0739
+      ]
+    }
+  },
+  "bootstrap_any_serious": {
+    "all test reports": {
+      "diff": 0.0082,
+      "ci95": [
+        -0.0022,
+        0.018
+      ]
+    },
+    "rare/unseen symptom": {
+      "diff": 0.0106,
+      "ci95": [
+        -0.0054,
+        0.0268
+      ]
+    },
+    "common symptoms only": {
+      "diff": -0.0006,
+      "ci95": [
+        -0.015,
+        0.013
+      ]
+    },
+    "rare, excl. ovarian cancer": {
+      "diff": 0.0256,
+      "ci95": [
+        0.0042,
+        0.0467
+      ]
+    }
+  },
+  "bootstrap_macro_no_product": {
+    "all test reports": {
+      "diff": 0.0247,
+      "ci95": [
+        0.0158,
+        0.0333
+      ]
+    },
+    "rare/unseen symptom": {
+      "diff": 0.0222,
+      "ci95": [
+        0.0065,
+        0.0376
+      ]
+    },
+    "common symptoms only": {
+      "diff": 0.0056,
+      "ci95": [
+        -0.0073,
+        0.0184
+      ]
+    },
+    "rare, excl. ovarian cancer": {
+      "diff": 0.0467,
+      "ci95": [
+        0.0302,
+        0.0631
+      ]
+    }
+  },
+  "any_serious_threshold": {
+    "LogReg": {
+      "threshold": 0.39,
+      "precision": 0.387,
+      "recall": 0.694,
+      "f1": 0.497,
+      "tp": 1461,
+      "fp": 2312,
+      "fn": 645,
+      "tn": 4031,
+      "flagged_share": 0.447
+    },
+    "NN": {
+      "threshold": 0.42,
+      "precision": 0.406,
+      "recall": 0.651,
+      "f1": 0.5,
+      "tp": 1370,
+      "fp": 2005,
+      "fn": 736,
+      "tn": 4338,
+      "flagged_share": 0.399
+    }
+  },
+  "ablations_test_macro": {
+    "LogReg baseline": 0.7365,
+    "NN (a) symptoms": 0.7266,
+    "NN (b) + product": 0.7326,
+    "NN (c) + tabular": 0.7638,
+    "NN (d) symptoms + tabular (no product)": 0.7612
+  },
+  "ablations_val_macro": {
+    "LogReg baseline": 0.7298,
+    "NN (a) symptoms": 0.7293,
+    "NN (b) + product": 0.755,
+    "NN (c) + tabular": 0.7724,
+    "NN (d) symptoms + tabular (no product)": 0.7567
+  },
+  "k_clusters": 5
+}

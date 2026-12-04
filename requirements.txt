@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+torch
+sentence-transformers
+umap-learn
+jupyter
+ipykernel
