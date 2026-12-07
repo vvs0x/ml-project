@@ -87,7 +87,7 @@ reports. OVARIAN CANCER appears in only 11 training reports but in 1,769 test re
 | Group | n | LogReg macro-AUC | NN macro-AUC | NN − LogReg [95% bootstrap CI] |
 |---|---:|---:|---:|---|
 | All test reports | 8,449 | 0.737 | 0.764 | **+0.027 [+0.018, +0.037]** |
-| Rare / unseen symptom | 3,895 | 0.712 | 0.750 | **+0.038 [+0.022, +0.054]** |
+| Rare / unseen symptom | 3,895 | 0.712 | 0.750 | **+0.037 [+0.022, +0.054]** |
 | Common symptoms only | 4,554 | 0.762 | 0.764 | +0.001 [−0.011, +0.016] (n.s.) |
 | Rare, excluding ovarian cancer | 2,126 | 0.687 | 0.743 | **+0.055 [+0.036, +0.074]** |
 
@@ -139,7 +139,7 @@ still clearly interpretable:
 
 1. **The NN beats the baseline:** test macro-AUC 0.764 vs 0.737 (+0.027, 95% CI +0.018 to +0.037).
    It still wins when given the same information as LogReg (no product names): +0.025.
-2. **The gain is concentrated in reports with rare symptoms:** +0.038 (significant) in the rare
+2. **The gain is concentrated in reports with rare symptoms:** +0.037 (significant) in the rare
    group and +0.001 (not significant) in the common group. The rare-group gain grows to +0.055 when
    the ovarian-cancer reports are removed, so it is not one topic driving the result. This is the
    pattern the hypothesis predicts. When the bag-of-words has a column for every symptom, the

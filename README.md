@@ -11,7 +11,7 @@ that leak the outcome, and splitting by year (train ≤ 2014, validation 2015, t
 compare a one-hot + logistic-regression baseline with a neural network on pretrained embeddings
 (SapBERT for symptoms, MiniLM for product names). The network reaches a test macro-AUC of
 **0.764 vs 0.737** (+0.027, 95% bootstrap CI +0.018 to +0.037). As hypothesised, the gain is
-concentrated in reports with rare or unseen symptoms (+0.038). On reports with only common
+concentrated in reports with rare or unseen symptoms (+0.037). On reports with only common
 symptoms there is no difference. Details, limitations and all numbers are in `results/summary.md`.
 
 ## How to run
@@ -61,6 +61,9 @@ The first run computes the embeddings and stores them in `cache/` (`.npy` files)
 | `results/summary.md` | final numbers, whether the hypothesis holds, limitations |
 | `results/slides_outline.md` | content for the 5 slides |
 | `results/qa_prep.md` | likely questions with short answers |
+| `slides/FDA_CAERS_final.pptx` | the presentation: 5 slides + 5 backup slides, script in the speaker notes |
+| `slides/FDA_CAERS_5min.pptx` | previous version of the deck (no network diagram, no backups) |
+| `STUDY_GUIDE.md` | the whole project explained from zero, linked to the slides and the code |
 | `results/*.csv`, `key_numbers.json` | intermediate tables (leak scan, hyperparameter search, ablations, bootstrap, clusters, …) |
 
 `food_events.ipynb` is the original starter notebook and is not part of the pipeline.

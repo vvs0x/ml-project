@@ -1,5 +1,9 @@
 # Q&A preparation: likely questions and short answers
 
+Backup slides in `slides/FDA_CAERS_final.pptx` that support an answer: B1 per-outcome results (Q14),
+B2 training and early stopping, B3 threshold and confusion matrix, B4 robustness (Q10, Q11, Q12, Q13),
+B5 clusters (Q17).
+
 **1. Why SapBERT?**
 SapBERT is PubMedBERT (a BERT model pretrained on biomedical papers) further trained on the UMLS
 medical thesaurus, so that different names of the same medical concept get nearby vectors. Our
@@ -64,7 +68,7 @@ interval [−0.002, +0.018] includes 0, and we say so.
 
 **11. Isn't the rare-symptom result just the ovarian-cancer reports?**
 We checked. Removing all ovarian-cancer reports from the rare group makes the NN's advantage
-*larger* (+0.055 instead of +0.038). The DEATH improvement also survives: 0.814 → 0.881 without them.
+*larger* (+0.055 instead of +0.037). The DEATH improvement also survives: 0.814 → 0.881 without them.
 
 **12. Is the comparison fair? The NN gets product names and LogReg doesn't.**
 Good point, so we ran ablation (d): the NN with symptoms + tabular features only, the same

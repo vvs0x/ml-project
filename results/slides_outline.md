@@ -2,6 +2,11 @@
 
 All figures are in `figures/`. Numbers are from the test set (2016–17) unless stated otherwise.
 
+The finished deck is `slides/FDA_CAERS_final.pptx`. It has these 5 slides (slide 3 with a network
+diagram: 1,200 inputs → 512 → 128 → 8 outputs) and 5 backup slides that are shown only if asked:
+B1 per-outcome AUC, B2 training curve / early stopping, B3 confusion matrix for ANY_SERIOUS,
+B4 ablation + robustness checks, B5 clusters. The exact script is in the speaker notes.
+
 ---
 
 ## Slide 1: Which incoming reports should the FDA read first?
@@ -76,7 +81,7 @@ settings scored within 0.01 of each other.
 **Bullets**
 - **Temporal split:** train ≤ 2014, tune on 2015, test on 2016–17. Test never used for any choice. Metrics are ROC-AUC and PR-AUC (not accuracy: labels are rare).
 - **Overall:** macro-AUC **0.764 (NN) vs 0.737 (LogReg)**, difference +0.027, 95% bootstrap CI [+0.018, +0.037].
-- **Rare-symptom reports:** +0.038 [+0.022, +0.054]. **Common-symptom reports:** +0.001 (no difference). Excluding ovarian cancer, the rare-group gain is +0.055.
+- **Rare-symptom reports:** +0.037 [+0.022, +0.054]. **Common-symptom reports:** +0.001 (no difference). Excluding ovarian cancer, the rare-group gain is +0.055.
 - Biggest gains: DEATH 0.69 → 0.87, ER visit 0.80 → 0.85. NN is worse on DISABILITY (0.68 → 0.60).
 - Triage label ANY_SERIOUS: 0.720 → 0.728 (CI includes 0). At the validation-chosen threshold, ~65–69% of serious reports are caught while flagging ~40–45% of reports.
 
